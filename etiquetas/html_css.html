@@ -44,8 +44,20 @@
 
       <section class="card">
         <h2>Enlace tipo boton</h2>
-        <a class="btn" href="#"> Ir al aula digital </a>
+        <a class="btn" href="#" onclick="saludo('Hola mundo')">
+          Ir al aula digital
+        </a>
       </section>
     </main>
+
+    <script lang="js">
+      function saludo(msj) {
+        var algo = 10;
+        alert(msj);
+        //  mensaje en consola var declarada arriba
+        console.log("Hola desde JavaScript");
+        console.log(algo);
+      }
+    </script>
   </body>
 </html>
