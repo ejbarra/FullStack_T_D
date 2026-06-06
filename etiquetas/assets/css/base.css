@@ -9,3 +9,49 @@ body {
   padding: 30px;
   margin-bottom: 50px;
 }
+ul {
+  color: darkblue;
+  /* El ultimo manda   */
+  list-style-type: square;
+  list-style-type: none;
+
+  background-color: aqua;
+  border: 2px solid;
+  /* Aplica margen solo arriba de HTML en la lista */
+  padding-top: 10px;
+  /* width: ; en absoluto y en relativo   */
+  width: 150px;
+  width: 50%;
+}
+
+li {
+  /* Aplica el margen a todos los elementos de la lista   */
+  margin-bottom: 10px;
+  /* cambia el puntero por manito   */
+  cursor: pointer;
+}
+
+/* Cambia el color donde se situa el puntero */
+li:hover {
+  background-color: black;
+  color: white;
+  text-decoration: underline;
+}
+
+/*cambio color de letra y eliminacion de decoracion */
+
+a {
+  color: red;
+  text-decoration: none;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+.btn {
+  background-color: chocolate;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
